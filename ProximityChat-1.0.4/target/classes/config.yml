@@ -1,6 +1,0 @@
-# Maximum radius in blocks. The effective range is the smaller of this value
-# and both players' simulation-distance values multiplied by 16 blocks.
-maximum-distance: 256
-
-# The server console always receives normal player chat when enabled.
-console-receives-all: true
